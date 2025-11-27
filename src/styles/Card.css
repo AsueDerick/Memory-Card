@@ -1,0 +1,16 @@
+/* src/styles/Card.css */
+.card{
+  background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border:1px solid rgba(255,255,255,0.04);
+  border-radius:12px;
+  padding:12px;
+  text-align:center;
+  cursor:pointer;
+  transition: transform .16s ease, box-shadow .16s;
+  user-select:none;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 8px 24px rgba(2,6,23,0.6)}
+.card-image img{width:96px;height:96px;object-fit:contain;display:block;margin:0 auto}
+.card-name{text-transform:capitalize;margin-top:8px;color:#dfe8ee}
+.card-clicked{opacity:0.6;transform:scale(0.98)}
+.card-noimg{width:96px;height:96px;display:flex;align-items:center;justify-content:center;background:#132032;border-radius:8px;color:#7ea7b6}

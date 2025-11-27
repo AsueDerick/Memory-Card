@@ -1,0 +1,13 @@
+/* src/styles/Header.css */
+.headerBar {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:18px;
+  gap:12px;
+}
+.title{font-size:1.6rem;font-weight:700}
+.scoreBoard{display:flex;gap:12px;align-items:center}
+.scoreItem{background:rgba(255,255,255,0.03);padding:8px 12px;border-radius:8px}
+.shuffleBtn{background:var(--accent);border:none;padding:8px 12px;border-radius:8px;color:#042a2f;cursor:pointer}
+.shuffleBtn:hover{opacity:0.92}
